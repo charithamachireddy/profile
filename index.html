@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Charitha Machireddy — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Charitha Machireddy — Full Stack Developer. Projects, skills, contact." />
+
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#7c3aed;--muted:#94a3b8;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#e6eef8;background:linear-gradient(180deg,var(--bg),#071025)}
+    a{color:inherit;text-decoration:none}
+
+    /* container */
+    .wrap{max-width:1100px;margin:40px auto;padding:24px}
+
+    /* navbar */
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav{display:flex;gap:18px;align-items:center}
+    .nav-link{color:var(--muted);font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 14px;border-radius:10px}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    .intro h1{font-size:32px;margin:0 0 8px}
+    .intro p{color:var(--muted);line-height:1.5}
+    .socials{margin-top:14px;display:flex;gap:8px}
+    .btn{padding:8px 12px;border-radius:8px;background:var(--glass);border:1px solid rgba(255,255,255,0.03);color:#cfe6ff}
+
+    /* card */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .profile{display:flex;flex-direction:column;gap:12px;align-items:center}
+    .avatar{width:220px;height:220px;border-radius:14px;background:linear-gradient(180deg,#10202b,#133245);display:flex;align-items:center;justify-content:center;font-size:40px;color:#cfe6ff}
+
+    /* sections */
+    section{margin-top:26px}
+    h2{margin:0 0 12px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .project{padding:14px;border-radius:12px}
+    .project h3{margin:0 0 8px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.02)}
+
+    /* contact */
+    .contact-form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.05);padding:10px;border-radius:8px;color:#e6eef8}
+
+    /* footer */
+    footer{margin-top:34px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:600px){
+      .grid{grid-template-columns:1fr}
+      nav{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">CM</div>
+        <div>
+          <div style="font-weight:700">Charitha Machireddy</div>
+          <div style="font-size:12px;color:var(--muted)">Full Stack Developer</div>
+        </div>
+      </div>
+
+      <nav>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="cta" href="#contact">Hire Me</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <div class="card">
+            <h1>Hi — I'm Charitha. I build modern web apps.</h1>
+            <p>I am a full-stack developer learning and building projects with HTML, CSS, JavaScript and Python. I enjoy turning ideas into clean, responsive products.</p>
+
+            <div class="socials">
+              <a class="btn" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn" href="mailto:charitha@example.com">Email</a>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:12px;margin-top:12px">
+            <div class="card" style="flex:1">
+              <strong>Experience</strong>
+              <div style="color:var(--muted);margin-top:6px">Projects, internships and coursework</div>
+            </div>
+            <div class="card" style="width:140px;text-align:center">
+              <strong>Location</strong>
+              <div style="color:var(--muted);margin-top:6px">India</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card profile">
+          <div class="avatar">CM</div>
+          <div style="text-align:center">
+            <div style="font-weight:700">Charitha Machireddy</div>
+            <div style="color:var(--muted);font-size:13px">Full Stack Developer — HTML • CSS • JS • Python</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="card">
+          <h2>About</h2>
+          <p style="color:var(--muted)">I'm a final-year student learning full stack development at NXT Wave. I build responsive websites and simple web apps — focus on clean UI, accessibility and good performance. I'm currently working on projects involving user login and data storage.</p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <div class="card project">
+            <h3>Hostel Management System</h3>
+            <p style="color:var(--muted)">Full-stack app to manage rooms, outpasses, food menu and student records. Built with HTML/CSS/JS and a backend (can be Node/Java).</p>
+            <p><a href="#">View Repo</a></p>
+          </div>
+
+          <div class="card project">
+            <h3>NLP Chatbot</h3>
+            <p style="color:var(--muted)">A simple chatbot prototype for course assistance — uses basic NLP techniques.</p>
+            <p><a href="#">View Repo</a></p>
+          </div>
+
+          <div class="card project">
+            <h3>Portfolio Website</h3>
+            <p style="color:var(--muted)">This site — responsive single page portfolio with projects, contact form and downloadable resume.</p>
+            <p><a href="#">Download</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="card">
+          <div class="skills">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">React</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">Python</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Git</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="card">
+          <form class="contact-form" onsubmit="sendMessage(event)">
+            <input id="name" placeholder="Your name" required />
+            <input id="email" type="email" placeholder="Email" required />
+            <input id="subject" placeholder="Subject" />
+            <textarea id="message" rows="5" placeholder="Message"></textarea>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button class="cta" type="submit">Send</button>
+              <a class="btn" href="mailto:charitha@example.com">Or email me</a>
+            </div>
+            <div id="formStatus" style="color:var(--muted);font-size:13px;margin-top:8px"></div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="year"></span> Charitha Machireddy — Built with ❤️</div>
+    </footer>
+  </div>
+
+  <script>
+    // small interactive bits
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function sendMessage(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const subject = document.getElementById('subject').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const status = document.getElementById('formStatus');
+
+      if(!name || !email){
+        status.textContent = 'Please provide name and email.';return;
+      }
+
+      // This demo uses mailto to open user's email client. For production, wire to a backend or service.
+      const mailto = `mailto:charitha@example.com?subject=${encodeUR
